@@ -1,0 +1,6 @@
+@StripePaymentAPI_HostAddress = http://localhost:5192
+
+GET {{StripePaymentAPI_HostAddress}}/stripe/
+Accept: application/json
+
+###

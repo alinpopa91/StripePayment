@@ -1,0 +1,130 @@
+###############################################
+# Root
+###############################################
+# System / OS files
+.DS_Store
+Thumbs.db
+ehthumbs.db
+Icon?
+Desktop.ini
+
+# Logs and temp
+*.log
+*.tmp
+*.bak
+*.swp
+*.swo
+*.pid
+*.lock
+
+# Environment & secrets
+.env
+.env.*
+secrets.json
+appsettings.Development.json
+appsettings.Local.json
+appsettings.*.local.json
+
+###############################################
+# Backend (.NET 8)
+###############################################
+# Build output
+/backend/**/bin/
+/backend/**/obj/
+/backend/**/publish/
+/backend/**/Debug/
+/backend/**/Release/
+/backend/**/TestResults/
+/backend/**/Logs/
+/backend/**/coverage/
+/backend/**/temp/
+
+# Compiled files
+*.dll
+*.exe
+*.pdb
+*.cache
+*.dbmdl
+*.nupkg
+*.snupkg
+*.FileListAbsolute.txt
+
+# IDE / User specific
+/backend/.vs/
+/backend/.idea/
+/backend/.vscode/
+/.vs/
+/.idea/
+/.vscode/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# NuGet packages
+packages/
+.nuget/
+*.nuget.props
+*.nuget.targets
+project.lock.json
+project.fragment.lock.json
+
+# Migrations or local dbs
+/backend/**/Migrations/
+/backend/**/Database/
+/backend/**/*.mdf
+/backend/**/*.ldf
+
+###############################################
+# Frontend (React)
+###############################################
+/frontend/node_modules/
+/frontend/build/
+/frontend/dist/
+/frontend/.next/
+/frontend/out/
+/frontend/.cache/
+/frontend/.vscode/
+/frontend/.idea/
+/frontend/coverage/
+/frontend/temp/
+/frontend/logs/
+/frontend/export/
+/frontend/uploads/
+/frontend/downloads/
+
+# Env files
+/frontend/.env
+/frontend/.env.*
+/frontend/npm-debug.log*
+/frontend/yarn-debug.log*
+/frontend/yarn-error.log*
+/frontend/package-lock.json
+
+###############################################
+# CI/CD, Containers, Git
+###############################################
+# Git
+.git/
+.gitignore
+*.orig
+*.patch
+
+# CI/CD
+artifacts/
+.azure-pipelines/
+pipeline-artifacts/
+coverage.xml
+
+# Docker (optional)
+docker-compose.override.yml
+Dockerfile.local
+.dockerignore
+
+###############################################
+# Keep these files
+###############################################
+!README.md
+!backend/
+!frontend/
+!.gitignore
